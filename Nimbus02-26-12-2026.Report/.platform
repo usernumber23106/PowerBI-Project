@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Nimbus02-26-12-2026"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9f4d28e5-5f3a-440a-83f8-af7fd4f40a04"
+  }
+}
