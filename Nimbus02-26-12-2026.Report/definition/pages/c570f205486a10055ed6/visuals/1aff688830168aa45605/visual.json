@@ -3,10 +3,10 @@
   "name": "1aff688830168aa45605",
   "position": {
     "x": 147.14332044405637,
-    "y": 82.768117749781709,
+    "y": 245.23886740676062,
     "z": 0,
     "height": 190.06012224023948,
-    "width": 323.40875639266557,
+    "width": 757.17500311837341,
     "tabOrder": 0
   },
   "visual": {
@@ -34,23 +34,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "59b06513d0001d53dcc2",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "financials"
-              }
-            },
-            "Property": "total sales"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }
