@@ -1,0 +1,5 @@
+relationship 87aa51ab-569f-489e-b1df-6a04b6bd7e38
+	joinOnDateBehavior: datePartOnly
+	fromColumn: financials.Date
+	toColumn: LocalDateTable_f2e117c4-381f-4d27-ae07-f9f0b3438eae.Date
+

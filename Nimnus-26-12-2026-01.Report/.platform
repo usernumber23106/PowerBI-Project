@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Nimnus-26-12-2026-01"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "181c4f41-ac13-4b1d-8c25-811dbf0a8276"
+  }
+}
